@@ -10,7 +10,7 @@ library( "ANTsR" )
 
 source( "${ANTsR_PATH}/R/cbf_pasl_robust.R" ) # This prevents bug that is being examined now
 
-cbf <- cbf_pasl_robust( "pasl.nii.gz", "M0.nii.gz" )
+cbf <- cbf_pasl_robust( "pasl.nii.gz", "M0.nii.gz", labelfirst=0 )
 
 antsImageWrite( cbf, "pasl_cbf.nii.gz" )
 
