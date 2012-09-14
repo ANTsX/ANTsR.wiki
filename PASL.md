@@ -4,7 +4,7 @@ pasl.nii.gz = a time series of control / label data
 
 m0.nii.gz = a time series ( 1 time point is fine ) of M0 acquisition
 
-Commands to run
+**Commands to run**
 
 library( "ANTsR" )
 
