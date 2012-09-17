@@ -7,11 +7,11 @@ Calculate CBF from PASL data
 _optional inputs_
 * robust=TRUE : turn robust regression on/off
 * labelfirst=0 : order of control/label images in time series
-* lambda=0.9
-* alpha=0.95
-* TI1=700
-* TI2=1700
-* T1b=1664
+* lambda=0.9 : blood/tissue water partition coefficient ( g/mL )
+* alpha=0.95 : inversion efficiency
+* TI1=700 : ( msec )
+* TI2=1700 : ( msec )
+* T1b=1664 : T1 of blood ( msec )
 
 note: parameter default values from Chen Y. Test-Retest Reliability of Arterial Spin Labeling with Common Labeling Strategies. JMRI. 33:940-949. 2011.
 
