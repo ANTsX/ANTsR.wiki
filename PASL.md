@@ -2,7 +2,7 @@ Calculate CBF from PASL data
 
 **What you need to input**
 * pasl.nii.gz = a time series of control / label data
-* m0.nii.gz = a time series ( 1 time point is fine ) of M0 acquisition
+* m0.nii.gz = a time series ( 1 time point is fine ) of M0 acquisition/s
 
 _optional inputs_
 * robust=TRUE : turn robust regression on/off
