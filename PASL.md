@@ -22,7 +22,7 @@ note: parameter default values from Chen Y. Test-Retest Reliability of Arterial 
 3. An average M0 is created ( if multiple acquisitions )
 4. A brain mask is created from time series average
 5. ΔM is calculated via robust regression ( optional, may use standard linear regression )
-6. cbf = ( λ * ΔM ) / ( 2α * M0 * TI1 * exp( -TI2 / T1b ) )
+6. CBF = ( λ * ΔM ) / ( 2α * M0 * TI1 * exp( -TI2 / T1b ) )
 
 **Commands to run**
 
