@@ -1,4 +1,4 @@
-Calculate CBF from PASL data
+Calculate cerebral blood flow (CBF) from pulsed arterial spin labeled (PASL) MRI data
 
 **What you need to input**
 * pasl.nii.gz = a time series of control / label data
