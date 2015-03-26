@@ -1,3 +1,3 @@
 Welcome to the ANTsR wiki!
 
-1.[Reconstructing CBF from PASL-MRI](wiki/PASL)
+See the sidebar for different notes and examples based on ANTsR.
