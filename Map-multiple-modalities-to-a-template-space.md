@@ -14,3 +14,5 @@ We usually map through the high-resolution T1, per-modality brain extraction and
 * finally, save transformations and compose all maps to the template and transform / check results. use [`antsApplyTransforms`](https://github.com/stnava/ANTsR/blob/master/man/antsApplyTransforms.Rd) for this.
 
 one advantage of this approach is that label in template space can be transferred mostly consistently across modalities - but this assumes small/minimal error in the intra-subject+inter-subject mappings.  the degree to which this is achievable will always depend on data quality.
+
+Examples of this include the [PTBP](http://www.nature.com/articles/sdata20153) and the [Neurobattery](https://github.com/jeffduda/NeuroBattery).  These strategies evolve a bit with each dataset but are largely the same as what's been done for years.
