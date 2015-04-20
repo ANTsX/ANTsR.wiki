@@ -11,6 +11,6 @@ We usually map through the high-resolution T1, per-modality brain extraction and
   * same as bold for ASL 
   * for other modalities, modify brain extraction or registration approach as needed 
 
-* finally, save transformations and compose all maps to the template and transform / check results.
+* finally, save transformations and compose all maps to the template and transform / check results. use [`antsApplyTransforms`](https://github.com/stnava/ANTsR/blob/master/man/antsApplyTransforms.Rd) for this.
 
 one advantage of this approach is that label in template space can be transferred mostly consistently across modalities - but this assumes small/minimal error in the intra-subject+inter-subject mappings.  the degree to which this is achievable will always depend on data quality.
