@@ -13,7 +13,6 @@ c(
 "cluster",
 "d3Network",
 "DMwR",
-"dplyr",
 "e1071",
 "extremevalues",
 "fastICA",
