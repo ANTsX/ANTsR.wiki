@@ -5,7 +5,7 @@
 * clustering before hypothesis testing, not hypothesis testing then clustering
     * this conserves statistical power in a controllable manner by reducing the number of tests that one must perform
 
-This algorithm allows one to interrogate data that is transformed into a common template space.  The output can be used for data investigation or directly as variables in a statistical model, just like classic regions of interest.  The algorithm can be applied to any continuous data that can be stored in a matrix format.  The algorithm, if given a mask, can also enforce spatial regularity on the components ( sometimes referred to as graphnet or fused lasso ) which allows the resulting eigenanatomy (pseudo-eigenvectors) to "look" like reasonable anatomical parcellations when plotted onto a brain.
+This algorithm allows one to interrogate data that is transformed into a common template space.  The output can be used for data investigation or directly as variables in a statistical model, just like classic regions of interest.  The algorithm can be applied to any continuous data that can be stored in a matrix format.  Examples of such data might include voxel-wise measurements of cortical thickness or volume, perfusion imaging or various scalar images derived from diffusion tensor data.  Connectivity matrices may also be passed as input. The algorithm, if given a mask, can also enforce spatial regularity on the components ( sometimes referred to as graphnet or fused lasso ) which allows the resulting eigenanatomy (pseudo-eigenvectors) to "look" like reasonable anatomical parcellations when plotted onto a brain.
 
 Eigenanatomy key contributions include:
 
@@ -13,9 +13,9 @@ Eigenanatomy key contributions include:
     * these priors are similar to a ridge penalty on PCA but we also determine sparseness based on the priors
 * the L1 sparseness operator incorporates a smoothing operation (tunable by the user) that makes sure the solutions are smooth and/or clustered
 * two alternatives for automated parameter selection
-    * the users provides regions of interest
+    * the users provides regions of interest which sets both sparseness and number of components
     * the algorithms (`eanatSelect` and `eanatDef`) in ANTsR analyze the data and recommend the number of components and sparseness
 * exploit the fact that eigenanatomy components are ordered by explained variance to prioritize testing (see `testEanat`).  This function will return the number of eigenanatomy components to test, given a statistical model.
-* 
+* we also allow the user to enforce the pseudo-eigenvectors to have non-negative (or unsigned) weights, which means they can be interpreted as weighted averages.
 
-The algorithm is a regularized version of principal component analysis.  It follows along the same path as [several other works](https://scholar.google.com/scholar?q=sparse+principal+component+analysis&btnG=&hl=en&as_sdt=0%2C22&as_vis=1). A second less often used analogy is factor analysis. i am no expert on the topic but the idea that one is trying to reconstruct the original data from a few components ( or factors ) is very similar. Additionally, eanat uses regularization to influence the (enormous) solution space such that it fits our ideas of anatomy ( if we so choose ) or to be completely data-driven but still smooth (i.e. not just a bunch of individual and unconnected noisy voxels).
+Technically, the algorithm is a regularized version of principal component analysis.  It follows along the same path as [several other works](https://scholar.google.com/scholar?q=sparse+principal+component+analysis&btnG=&hl=en&as_sdt=0%2C22&as_vis=1). A second less often used analogy is factor analysis. i am no expert on the topic but the idea that one is trying to reconstruct the original data from a few components ( or factors ) is very similar. Additionally, eanat uses regularization to influence the (enormous) solution space such that it fits our ideas of anatomy ( if we so choose ) or to be completely data-driven but still smooth (i.e. not just a bunch of individual and unconnected noisy voxels).
