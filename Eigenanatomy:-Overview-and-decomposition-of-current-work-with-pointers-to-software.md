@@ -1,4 +1,4 @@
-[Eigenanatomy](https://scholar.google.com/scholar?q=eigenanatomy&btnG=&hl=en&as_sdt=0%2C22&as_vis=1) is a general framework for reducing the dimensionality of imaging data into interpretable pieces.  We characterize eigenanatomy by two ideas:
+[Eigenanatomy](https://scholar.google.com/scholar?q=eigenanatomy&btnG=&hl=en&as_sdt=0%2C22&as_vis=1) is a general framework for reducing the dimensionality of imaging data into interpretable pieces.  We motivate eigenanatomy by two ideas:
 
 > "voxels that change together should hang together." 
 
