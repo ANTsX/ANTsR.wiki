@@ -29,4 +29,6 @@ Eigenanatomy key contributions include:
 
 **Practical use case**: link regions of interest to identify networks (see `joinEigenanatomy`).
 
+**Practical use case**: Eanat may be used like a segmentation algorithm where the segmentation is based on the data covariance.
+
 Technically, the algorithm is a regularized version of principal component analysis.  It follows along the same path as [several other works](https://scholar.google.com/scholar?q=sparse+principal+component+analysis&btnG=&hl=en&as_sdt=0%2C22&as_vis=1). A second less often used analogy is factor analysis. i am no expert on the topic but the idea that one is trying to reconstruct the original data from a few components ( or factors ) is very similar. Additionally, eanat uses regularization to influence the (enormous) solution space such that it fits our ideas of anatomy ( if we so choose ) or to be completely data-driven but still smooth (i.e. not just a bunch of individual and unconnected noisy voxels).
