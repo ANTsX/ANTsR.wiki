@@ -8,6 +8,8 @@ i.e. the voxels should form "networks" across the brain.
 
 this conserves statistical power in a controllable manner by reducing the number of tests that one must perform.
 
+![Eanat ex](https://cloud.githubusercontent.com/assets/324222/12224481/ab36dc2e-b7bf-11e5-9fc1-84b356480452.png)
+
 This algorithm allows one to interrogate data that is transformed into a common template space.  The output can be used for data investigation or directly as variables in a statistical model, just like classic regions of interest.  The algorithm can be applied to any continuous data that can be stored in a matrix format.  Examples of such data might include voxel-wise measurements of cortical thickness or volume, perfusion imaging or various scalar images derived from diffusion tensor data.  Connectivity matrices may also be passed as input. The algorithm, if given a mask, can also enforce spatial regularity on the components ( sometimes referred to as graphnet or fused lasso ) which allows the resulting eigenanatomy (pseudo-eigenvectors) to "look" like reasonable anatomical parcellations when plotted onto a brain.
 
 ### Eigenanatomy key contributions
