@@ -1,5 +1,5 @@
 Let us suppose we want the MNI coordinate of posterior cingulate cortex.  We choose [something from the literature](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC4076184/) which gives `0.0, 53.0, 26.0`.  In `ANTsR`, these coordinates work perfectly well.  Choose [another example](http://www.nature.com/ncomms/journal/v4/n1/fig_tab/ncomms2388_T1.html) and the result looks wrong.  The difference relates to the underlying coordinate system of the neuroimage representation, e.g. whether the data is in LPS or another [coordinate system](https://www.slicer.org/slicerWiki/index.php/Coordinate_systems).  The difference is often in the sign of the `y` coordinate but we recommend checking explicitly in your own data. Here is a way to check the anatomical location of coordinates in `ANTsR`.  
-```
+```r
 # create a sphere image
 if ( !exists("mask") ) 
   mask = antsImageRead( getANTsRData( "mni" ) ) %>% resampleImage( c( 4, 4, 4 ) )
