@@ -1,0 +1,25 @@
+Let us suppose we want the MNI coordinate of posterior cingulate cortex.  We choose [something from the literature](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC4076184/) which gives `0.0, 53.0, 26.0`.  In `ANTsR`, these coordinates work perfectly well.  Choose [another example](http://www.nature.com/ncomms/journal/v4/n1/fig_tab/ncomms2388_T1.html) and the result looks wrong.  The difference relates to the underlying coordinate system of the neuroimage representation, e.g. whether the data is in LPS or another [coordinate system](https://www.slicer.org/slicerWiki/index.php/Coordinate_systems).  The difference is often in the sign of the `y` coordinate but we recommend checking explicitly in your own data. Here is a way to check the anatomical location of coordinates in `ANTsR`.  
+```
+# create a sphere image
+if ( !exists("mask") ) 
+  mask = antsImageRead( getANTsRData( "mni" ) ) %>% resampleImage( c( 4, 4, 4 ) )
+pccMask  = mask * 0
+pccCoord = as.numeric( c(  0.0, 53.0, 26.0 ) ) # there is variability in reported MNI coords of PCC
+idx = antsTransformPhysicalPointToIndex( mask, pccCoord )
+rad = 6.0 # millimeters
+n = ceiling( rad / antsGetSpacing( mask ) )
+for (i in c(-n[1]:n[1]) ) {
+  for (j in c(-n[2]:n[2])) {
+    for (k in c(-n[3]:n[3])) {
+      local = idx + c(i,j,k)
+      localpt = as.numeric( antsTransformIndexToPhysicalPoint( mask, local ) )
+      dist = sqrt( sum( (localpt - pccCoord)*(localpt - pccCoord) ))
+      inImage = (prod(idx <= dim(mask)) == 1) && (length(which(idx < 1)) == 0 )
+      if ( (dist <= rad) && (inImage == TRUE ) ) {
+        pccMask[ local[1], local[2], local[3] ] = 1
+      }
+    }
+  }
+}
+plot( mask, pccMask, axis = 3, nslices = 30, ncolumns = 10 )
+```
