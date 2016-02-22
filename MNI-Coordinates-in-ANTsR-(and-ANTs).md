@@ -23,3 +23,12 @@ for (i in c(-n[1]:n[1]) ) {
 }
 plot( mask, pccMask, axis = 3, nslices = 30, ncolumns = 10 )
 ```
+
+Now here is the brief version using an existing ANTsR function.
+```r
+# create a sphere image
+if ( !exists("mask") ) 
+  mask = antsImageRead( getANTsRData( "mni" ) ) %>% resampleImage( c( 4, 4, 4 ) )
+pccMask = makePointsImage( matrix( c(0, 52, 34), nrow=1 ), mask, 10 )
+plot( mask, pccMask, axis = 3, nslices = 30, ncolumns = 10 )
+```
