@@ -32,3 +32,20 @@ if ( !exists("mask") )
 pccMask = makePointsImage( matrix( c(0, 52, 34), nrow=1 ), mask, 10 )
 plot( mask, pccMask, axis = 3, nslices = 30, ncolumns = 10 )
 ```
+
+Now let us suppose we want to map MNI points to our own template.
+We use an invertible map between 2 domains and apply to a point basis.
+
+```r
+fixed <- antsImageRead( getANTsRData("ch2") )
+moving <- antsImageRead( getANTsRData("mni") )
+mytx <- antsRegistration( fixed=fixed, moving=moving, typeofTransform = c("SyN") )
+data( "powers_areal_mni_itk", package = "ANTsR", envir = environment() )
+coords = powers_areal_mni_itk[,1:3]
+ch2reg   = antsRegistration( fixed, moving, typeofTransform = "SyN" )
+coordsw <- antsApplyTransformsToPoints( dim=3, points=coords,
+       transformlist=ch2reg$fwdtransforms, whichtoinvert=c(FALSE,FALSE) )
+ptrd = 3
+powersLabels = makePointsImage( coordsw, moving, radius = pard )
+plot( moving, powersLabels, axis=3, nslices=30 )
+```
