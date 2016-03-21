@@ -1,0 +1,53 @@
+A brief guide to writing ANTsR code.
+
+# Open an issue
+
+Before doing any work, it's a good idea to search the existing issues list and then if necessary create a new issue to discuss your proposed changes. 
+
+[See the ANTsR issues page](https://github.com/stnava/ANTsR/issues)
+
+Anyone can fork the repository, make and test their changes, then issue a pull request. We can then review the changes and merge the pull request into ANTsR. You can also merge from the upstream repository into your fork - this is important for keeping in sync with other developers. 
+
+[Learn more about working with issues and pull requests on Github](https://help.github.com/categories/collaborating-on-projects-using-issues-and-pull-requests/)
+
+
+# Adding R code
+
+## Documentation
+
+R functions must be properly documented with roxygen. Each user-exposed function must be documented (see the existing code for examples). The documentation is written in the `.R` file itself, the `.rmd` files in the `man/` directory are automatically generated and should not be edited by hand.
+
+Example function documentation for `myFunction.R`:
+
+```
+#' Concise one-sentence description of function.
+#'
+#' Expanded description of function.
+#'
+#' @param paramName a parameter to the function.
+#' @param anotherParam all parameters must be documented
+#' @return what is returned by the function, or "None" if nothing.
+#' @author Cook PA, OtherAuthor A
+#' @examples
+#' # Simple examples, must run successfully and quickly. These will be tested.
+#' \dontrun{ 
+#' Examples in here are not run, used for examples that are too long, or which
+#' require user input, or can't run automatically for other reasons. These examples 
+#' are useful to demonstrate more "real world" use, but they are not checked. 
+#'
+#' The developer must verify these and keep them up to date.
+#' }
+myFunction <- function(paramName, anotherParam = defaultValue) {
+```
+
+## Building the documentation
+
+In R:
+
+```
+library(roxygen2)
+setwd("/home/me/myAntsR")
+roxygenize()
+```
+
+# Testing 
