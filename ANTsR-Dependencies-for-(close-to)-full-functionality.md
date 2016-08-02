@@ -28,6 +28,7 @@ c(
 "mFilter",
 "misc3d",
 "moments",
+"nabor",
 "pixmap",
 "png",
 "pracma",
