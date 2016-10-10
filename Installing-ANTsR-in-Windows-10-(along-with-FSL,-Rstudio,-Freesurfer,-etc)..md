@@ -22,8 +22,48 @@ git clone https://github.com/stnava/ANTsR.git
 sudo apt-get install cmake
 sudo R CMD INSTALL ITKR
 # install ANTsR dependencies
-# start R and paste the install.packages command from:
-# https://github.com/stnava/ANTsR/wiki/ANTsR-Dependencies-for-(close-to)-full-functionality
+install.packages(
+c(
+"Rcpp","magrittr","dplyr",
+"abind",
+"BGLR",
+"caret",
+"cluster",
+"d3Network",
+"DMwR",
+"e1071",
+"extremevalues",
+"fastICA",
+"fpc",
+"glasso",
+"glmnet",
+"grid",
+"igraph",
+"knitr",
+"lme4",
+"magic",
+"MASS",
+"mFilter",
+"misc3d",
+"moments",
+"nabor",
+"pixmap",
+"png",
+"pracma",
+"psych",
+"randomForest",
+"rgl",
+"rmarkdown",
+"robust",
+"robustbase",
+"RRedsvd",
+"signal",
+"sna",
+"testthat",
+"visreg",
+"wmtsa")
+)
+# now you are ready to install ANTsR
 sudo R CMD INSTALL ANTsR
 ```
   
