@@ -27,8 +27,8 @@ sudo R CMD INSTALL ANTsR
   
 Voila! you now have ANTsR on Windows.  
   
-Now, Microsoft stys the Linux subsystem desn't support gui applications. This would mean that you can't plot in R. But the [workaround is ready]  (http://www.pcworld.com/article/3055403/windows/windows-10s-bash-shell-can-run-graphical-linux-applications-with-this-trick.html).  
-**[Install Xming](https://sourceforge.net/projects/xming/)** (an X-sever for Windows). Once you run Xming on Windows you will see the icon in the system tray. To tell you linux system where to display things, run the following command in bash:
+The Linux subsystem on Win10 is not supposed to support gui applications. This is a problem if you want to plot something in R, or use Gui applications. The [workaround](http://www.pcworld.com/article/3055403/windows/windows-10s-bash-shell-can-run-graphical-linux-applications-with-this-trick.html) is to use a local X-server in Windows:  
+**[Install Xming](https://sourceforge.net/projects/xming/)** and open it. Now tell the linux subsystem where to display things (the solution in the FSL installation below is similar):
 ```
 export DISPLAY=:0
 ```
