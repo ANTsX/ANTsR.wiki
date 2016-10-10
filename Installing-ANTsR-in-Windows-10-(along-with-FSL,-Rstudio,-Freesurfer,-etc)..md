@@ -41,7 +41,7 @@ sudo apt-get install libxslt1-dev # library needed for rstudio
 sudo gdebi rstudio-0.99.903-amd64.deb # rstudio install
 ```
 
-### And you can install FSL ([follow these instructions](www.nemotos.net/?p=1481)).
+### And you can install FSL ([follow these instructions](http://www.nemotos.net/?p=1481)).
 
 ### And you can install Freesurfer ([follow these instructions](http://stackoverflow.com/questions/32530340/freesurfer-installed-on-ubuntu))
 (Note, `freeview` is not working yet for me. May need to try other Freesurfer version. `recon-all` seems to be working but have't tried it well)
