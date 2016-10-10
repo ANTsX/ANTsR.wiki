@@ -45,6 +45,7 @@ sudo gdebi rstudio-0.99.903-amd64.deb # rstudio install
 ### Or Freesurfer ([follow these instructions](http://stackoverflow.com/questions/32530340/freesurfer-installed-on-ubuntu))
 (Note, Freeview is not working yet for me. May need to try other Freesurfer version. Recon-all seems to be working but have't tried it)
 
+### Or MRtrix ([as explained here](http://community.mrtrix.org/t/mrtrix-fsl-ants-on-the-windows-subsystem-for-linux/377))
 
 ### I have tried the GUI for FSL, Rstudio, R plots, all working fine.
 
