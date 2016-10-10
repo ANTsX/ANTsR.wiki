@@ -27,7 +27,8 @@ sudo R CMD INSTALL ANTsR
   
 Voila! you now have ANTsR on Windows.  
   
-Now, Microsoft stys the Linux subsystem desn't support gui applications. This would mean that you can't plot in R. But the [workaround is ready]  (http://www.pcworld.com/article/3055403/windows/windows-10s-bash-shell-can-run-graphical-linux-applications-with-this-trick.html). **[Install Xming](https://sourceforge.net/projects/xming/)** (an X-client) on Windows and open it. You will see the icon on system tray. Then, run the following command in the Windows bash:
+Now, Microsoft stys the Linux subsystem desn't support gui applications. This would mean that you can't plot in R. But the [workaround is ready]  (http://www.pcworld.com/article/3055403/windows/windows-10s-bash-shell-can-run-graphical-linux-applications-with-this-trick.html).  
+**[Install Xming](https://sourceforge.net/projects/xming/)** (an X-client) on Windows and open it. You will see the icon on system tray. Then, run the following command in the Windows bash:
 ```
 export DISPLAY=:0
 ```
