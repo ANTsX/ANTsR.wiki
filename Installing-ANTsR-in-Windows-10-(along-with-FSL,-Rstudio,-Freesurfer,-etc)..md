@@ -41,12 +41,12 @@ sudo apt-get install libxslt1-dev # library needed for rstudio
 sudo gdebi rstudio-0.99.903-amd64.deb # rstudio install
 ```
 
-### And you can now install FSL ([follow these instructions](www.nemotos.net/?p=1481)).
+### And you can install FSL ([follow these instructions](www.nemotos.net/?p=1481)).
 
-### Or Freesurfer ([follow these instructions](http://stackoverflow.com/questions/32530340/freesurfer-installed-on-ubuntu))
+### And you can install Freesurfer ([follow these instructions](http://stackoverflow.com/questions/32530340/freesurfer-installed-on-ubuntu))
 (Note, Freeview is not working yet for me. May need to try other Freesurfer version. Recon-all seems to be working but have't tried it)
 
-### Or MRtrix ([as explained here](http://community.mrtrix.org/t/mrtrix-fsl-ants-on-the-windows-subsystem-for-linux/377))
+### And you can install MRtrix ([see this](http://community.mrtrix.org/t/mrtrix-fsl-ants-on-the-windows-subsystem-for-linux/377))
 
 ### I have tried the GUI for FSL, Rstudio, R plots, all working fine.
 
