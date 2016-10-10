@@ -1,6 +1,7 @@
 Good news!
 
-Windows 10 has enabled a full Ubuntu subsystem that enables `bash` and allows any kind of Linux packages to be installed. You can now have ANTsR, ANTs, FSL, Freesurfer directly on Windows 10. Things work only if your Windows 10 is updated with the anniversary update (Aug 2016)
+Windows 10 has enabled a full Ubuntu subsystem that enables `bash` and allows any kind of Linux packages to be installed. You can now have ANTsR, ANTs, FSL, Freesurfer directly on Windows 10.  
+**Attention!! This will work only if your Windows 10 is updated with the anniversary update (Aug 2016).**
 
 # Here are the instructions to get ANTsR running
 ### Enable the Linux subsystem on Windows 10
