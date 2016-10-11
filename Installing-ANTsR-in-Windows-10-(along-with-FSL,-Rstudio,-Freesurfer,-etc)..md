@@ -89,7 +89,7 @@ sudo gdebi rstudio-0.99.903-amd64.deb
 ### And you can install Freesurfer ([see instructions](http://nuclear-imaging.info/site_content/2016/09/12/installing-running-freesurfer-windows-10/))
 (Note, `freeview` is not working yet for me. May need to try other Freesurfer version. `recon-all` seems to be working but have't tried it well)
 ***
-### And you can install MRtrix ([see this](http://community.mrtrix.org/t/mrtrix-fsl-ants-on-the-windows-subsystem-for-linux/377))
+### And you can install MRtrix ([see instructions](http://mrtrix.readthedocs.io/en/latest/installation/linux_install.html) and [this post](http://community.mrtrix.org/t/mrtrix-fsl-ants-on-the-windows-subsystem-for-linux/377))
 ***
 ### Finally, you can install ANTs
 ```
