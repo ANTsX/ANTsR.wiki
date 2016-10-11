@@ -90,6 +90,15 @@ sudo gdebi rstudio-0.99.903-amd64.deb # rstudio install
 
 ### And you can install MRtrix ([see this](http://community.mrtrix.org/t/mrtrix-fsl-ants-on-the-windows-subsystem-for-linux/377))
 
-### I have tried the GUI for FSL, Rstudio, R plots, all working fine.
+### Finally, you can install ANTs
+```
+sudo apt-get install cmake-curses-gui ### install ccmake
+git clone git://github.com/stnava/ANTs.git
+mkdir antsbin
+cd antsbin
+ccmake ../ANTs # in the ccmake display, type “c” twice (configure), then type “g” (generate) and exit
+make -j 4
+```
 
-It might be worth putting similar instructions from ANTsR installation page.
+#### I have tried the GUI for FSL, Rstudio, R plots, all working fine.
+
