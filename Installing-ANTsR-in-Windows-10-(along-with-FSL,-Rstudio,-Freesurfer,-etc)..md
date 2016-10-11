@@ -100,5 +100,5 @@ ccmake ../ANTs # in the ccmake display, type “c” twice (configure), then typ
 make -j 4
 ```
 
-#### I have tried the GUI for FSL, Rstudio, R plots, all working fine.
+#### I have tried the GUI for FSL, Rstudio, R plots, all work well.
 
