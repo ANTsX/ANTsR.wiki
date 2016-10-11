@@ -1,10 +1,10 @@
-Good news!
-
-Windows 10 has enabled a full Ubuntu subsystem that enables `bash` and allows any kind of Linux packages to be installed. You can now have ANTsR, ANTs, FSL, Freesurfer directly on Windows 10.  
+In August 2016, Windows 10 has enabled a full Ubuntu subsystem that enables `bash` and allows any kind of Linux packages to be installed. You can now have ANTsR, ANTs, FSL, Freesurfer directly on Windows 10.  
   
-**Attention!! This will work only if your Windows 10 is updated with the anniversary update (Aug 2016).**
+***  
+# Here are the instructions to get ANTsR running on Windows 10
+_**This will work only if your Windows 10 is updated with the anniversary update (Aug 2016).**_
 
-# Here are the instructions to get ANTsR running
+
 ### Enable the Linux subsystem on Windows 10
 Follow the instructions here: https://msdn.microsoft.com/en-us/commandline/wsl/install_guide
 
@@ -74,22 +74,23 @@ The Linux subsystem on Win10 is not supposed to support gui applications. This i
 ```
 export DISPLAY=:0
 ```
-
+***
 ### Now you can install Rstudio:
 ```
 sudo apt-get install gdebi-core
-# get rstudio 64bit for Ubuntu https://www.rstudio.com/products/rstudio/download/
 sudo apt-get install libxslt1-dev # library needed for rstudio
-sudo gdebi rstudio-0.99.903-amd64.deb # rstudio install
+# get rstudio 64bit for Ubuntu at https://www.rstudio.com/products/rstudio/download/
+wget https://download1.rstudio.org/rstudio-0.99.903-amd64.deb
+sudo gdebi rstudio-0.99.903-amd64.deb
 ```
-
+***
 ### And you can install FSL ([follow these instructions](http://www.nemotos.net/?p=1481)).
-
+***
 ### And you can install Freesurfer ([follow these instructions](http://stackoverflow.com/questions/32530340/freesurfer-installed-on-ubuntu))
 (Note, `freeview` is not working yet for me. May need to try other Freesurfer version. `recon-all` seems to be working but have't tried it well)
-
+***
 ### And you can install MRtrix ([see this](http://community.mrtrix.org/t/mrtrix-fsl-ants-on-the-windows-subsystem-for-linux/377))
-
+***
 ### Finally, you can install ANTs
 ```
 sudo apt-get install cmake-curses-gui ### install ccmake
@@ -99,6 +100,6 @@ cd antsbin
 ccmake ../ANTs # in the ccmake display, type “c” twice (configure), then type “g” (generate) and exit
 make -j 4
 ```
-
-#### I have tried the GUI for FSL, Rstudio, R plots, all work well.
+***
+#### I have tried the FSL, Rstudio, and R plots so far, and GUIs work well.
 
