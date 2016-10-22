@@ -113,5 +113,5 @@ ccmake ../ANTs
 make -j 4
 ```
 ***
-#### So far I have tried the GUIs for `fslview`, `freeview`, `rstudio`, and R plots, all working well (albeit showing warning and errors in command line, which will fixed in later version of Windows Linux Subsystem).
+So far I have tried the GUIs for `fslview`, `freeview`, `rstudio`, and R plots, all working well (albeit showing warning and errors in command line, which will fixed in later version of Windows Linux Subsystem).
 
