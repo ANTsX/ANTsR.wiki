@@ -112,7 +112,7 @@ ccmake ../ANTs
 # in the ccmake display, type “c” (configure) twice, then type “g” (generate and exit)
 make -j 4
 ```
-Add ANTs to your the path and enjoy:
+Add ANTs to the path:
 ```
 echo "export ANTSPATH=$PWD/bin" >> ~/.bashrc
 echo "PATH=\${ANTSPATH}:\${PATH}" >> ~/.bashrc
