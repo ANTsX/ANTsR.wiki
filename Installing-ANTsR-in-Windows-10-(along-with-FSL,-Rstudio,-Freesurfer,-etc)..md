@@ -100,7 +100,7 @@ sudo gdebi rstudio-0.99.903-amd64.deb
 (To make sure `freeview` will work, get the nightly builds. The official release did not work for me.)
 ***
 ### And you can install MRtrix ([see instructions](http://mrtrix.readthedocs.io/en/latest/installation/linux_install.html) and [this post](http://community.mrtrix.org/t/mrtrix-fsl-ants-on-the-windows-subsystem-for-linux/377))  
-_MRtrix viewer (`mrview`) will not work, it uses _
+_MRtrix viewer (`mrview`) requires special drivers and [will not work](http://mrtrix.readthedocs.io/en/latest/getting_started/troubleshooting.html#remote-display)._
 ***
 ### Finally, you can install ANTs
 ```
