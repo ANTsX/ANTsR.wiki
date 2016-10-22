@@ -112,6 +112,13 @@ ccmake ../ANTs
 # in the ccmake display, type “c” (configure) twice, then type “g” (generate and exit)
 make -j 4
 ```
+Add ANTs to your the path and enjoy:
+```
+echo "export ANTSPATH=$PWD/bin" >> ~/.bashrc
+echo "PATH=\${ANTSPATH}:\${PATH}" >> ~/.bashrc
+echo "PATH=${PWD}/../ANTs/Scripts/:\${PATH}"  >> ~/.bashrc
+source ~/.bashrc
+```
 ***
 So far I have tried the GUIs for `fslview`, `freeview`, `rstudio`, and R plots, all working well (albeit showing warning and errors in command line, which will fixed in later versions of Windows Linux Subsystem).
 
