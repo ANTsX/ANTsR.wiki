@@ -11,6 +11,7 @@ Follow the instructions here: https://msdn.microsoft.com/en-us/commandline/wsl/i
 ### Install R-base and git  
 **_You may need to disable antivirus software (Kaspersky, Avast, etc) to perform the next steps._**
 ```
+sudo apt-get update
 sudo apt-get install r-base-core # for me, installs R 3.0.2
 sudo apt-get install git
 ```
