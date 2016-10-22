@@ -99,7 +99,8 @@ sudo gdebi rstudio-0.99.903-amd64.deb
 ### And you can install Freesurfer ([see instructions](http://nuclear-imaging.info/site_content/2016/09/12/installing-running-freesurfer-windows-10/))
 (To make sure `freeview` will work, get the nightly builds. The official release did not work for me.)
 ***
-### And you can install MRtrix ([see instructions](http://mrtrix.readthedocs.io/en/latest/installation/linux_install.html) and [this post](http://community.mrtrix.org/t/mrtrix-fsl-ants-on-the-windows-subsystem-for-linux/377))
+### And you can install MRtrix ([see instructions](http://mrtrix.readthedocs.io/en/latest/installation/linux_install.html) and [this post](http://community.mrtrix.org/t/mrtrix-fsl-ants-on-the-windows-subsystem-for-linux/377))  
+_MRtrix viewer (`mrview`) will not work, it uses _
 ***
 ### Finally, you can install ANTs
 ```
@@ -111,5 +112,5 @@ ccmake ../ANTs # in the ccmake display, type “c” twice (configure), then typ
 make -j 4
 ```
 ***
-#### I have tried the FSL, Rstudio, and R plots so far, and GUIs work well.
+#### I have tried `fslview`, `freeview`, `rstudio`, and R plots so far, and GUIs work well.
 
