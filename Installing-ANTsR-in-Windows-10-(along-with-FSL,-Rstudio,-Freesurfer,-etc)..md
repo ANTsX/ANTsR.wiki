@@ -109,7 +109,7 @@ git clone git://github.com/stnava/ANTs.git
 mkdir antsbin
 cd antsbin
 ccmake ../ANTs
-# in the ccmake display, type “c” (configure) twice, then type “g” (generate) and exit
+# in the ccmake display, type “c” (configure) twice, then type “g” (generate and exit)
 make -j 4
 ```
 ***
