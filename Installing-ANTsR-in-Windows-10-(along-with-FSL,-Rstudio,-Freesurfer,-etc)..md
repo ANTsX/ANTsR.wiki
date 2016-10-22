@@ -7,9 +7,9 @@ _**This will work only if your Windows 10 is updated with the anniversary update
 
 ### Enable the Linux subsystem on Windows 10
 Follow the instructions here: https://msdn.microsoft.com/en-us/commandline/wsl/install_guide
-**_You may need to disable antivirus software (Kaspersky, Avast, etc) to perform the next steps._**
 
-### Install R-base and git
+### Install R-base and git  
+**_You may need to disable antivirus software (Kaspersky, Avast, etc) to perform the next steps._**
 ```
 sudo apt-get install r-base-core # for me, installs R 3.0.2
 sudo apt-get install git
