@@ -82,7 +82,7 @@ sudo R CMD INSTALL ANTsR
   
 Voila! you now have ANTsR on Windows.  
   
-The Linux subsystem was designed as a command line tool. To enable using graphic interfaces (Rstudio, FSL, Freesurfer) you have to install an X-server in Windows (for example: [Xming](https://sourceforge.net/projects/xming/) or [vcXsrv](https://sourceforge.net/projects/vcxsrv/reviews). The above options are not great, the most accurate display I tried is [MobaXterm](http://mobaxterm.mobatek.net/). However, no server I tried is stable, at some point all of them crash, but most of the gui work fine.
+The Linux subsystem was designed as a command line tool. To enable using graphic interfaces (Rstudio, FSL, Freesurfer) you have to install an X-server in Windows (for example: [Xming](https://sourceforge.net/projects/xming/) or [vcXsrv](https://sourceforge.net/projects/vcxsrv/reviews). The above options are not great, the most accurate display I tried is [MobaXterm](http://mobaxterm.mobatek.net/). However, none of them is stable, at some point all crashed for me. But most neuroimaging software run ok.
   
 ***
 ### Now you can install Rstudio:
