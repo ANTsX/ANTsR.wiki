@@ -13,7 +13,7 @@ Follow the instructions here: https://msdn.microsoft.com/en-us/commandline/wsl/i
 ```
 # quick way, but will install the older R 3.0.2
 sudo apt-get update
-sudo apt-get install r-base-core
+sudo apt-get -y install r-base-core
 ```
   
 ```
