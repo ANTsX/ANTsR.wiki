@@ -11,14 +11,24 @@ Follow the instructions here: https://msdn.microsoft.com/en-us/commandline/wsl/i
 ### Install R-base and git  
 **_You may need to disable antivirus software (Kaspersky, Avast, etc) to perform the next steps._**
 ```
+# quick way, but will install the older R 3.0.2
 sudo apt-get update
-sudo apt-get install r-base-core # for me, installs R 3.0.2
-sudo apt-get install git
+sudo apt-get install r-base-core
+```
+  
+```
+# longer, but will the recent R 3.3.1
+sudo sh -c 'echo "deb http://cran.rstudio.com/bin/linux/ubuntu trusty/" >> /etc/apt/sources.list'
+gpg --keyserver keyserver.ubuntu.com --recv-key E084DAB9
+gpg -a --export E084DAB9 | sudo apt-key add -
+sudo apt-get update
+sudo apt-get -y install r-base
 ```
 
 ### Install ITKR and ANTsR  
 Don't forget to install ANTsR dependencies
 ```
+sudo apt-get install git
 git clone https://github.com/stnava/ITKR.git
 git clone https://github.com/stnava/ANTsR.git
 sudo apt-get install cmake
