@@ -108,7 +108,8 @@ sudo apt-get install -y cmake-curses-gui ### install ccmake
 git clone git://github.com/stnava/ANTs.git
 mkdir antsbin
 cd antsbin
-ccmake ../ANTs # in the ccmake display, type “c” twice (configure), then type “g” (generate) and exit
+ccmake ../ANTs
+# in the ccmake display, type “c” (configure) twice, then type “g” (generate) and exit
 make -j 4
 ```
 ***
