@@ -26,15 +26,8 @@ sudo apt-get -y install r-base
 ```
 
 ### Install ITKR and ANTsR  
-Don't forget to install ANTsR dependencies
+First, open R and install ANTsR dependencies
 ```
-sudo apt-get install git
-git clone https://github.com/stnava/ITKR.git
-git clone https://github.com/stnava/ANTsR.git
-sudo apt-get install cmake
-sudo R CMD INSTALL ITKR
-  
-# install ANTsR dependencies
 install.packages(
 c(
 "Rcpp","magrittr","dplyr",
@@ -76,8 +69,14 @@ c(
 "visreg",
 "wmtsa")
 )
-
-# now you are ready to install ANTsR
+```
+Now install ANTsR:
+```
+sudo apt-get install git
+git clone https://github.com/stnava/ITKR.git
+git clone https://github.com/stnava/ANTsR.git
+sudo apt-get install cmake
+sudo R CMD INSTALL ITKR
 sudo R CMD INSTALL ANTsR
 ```
   
