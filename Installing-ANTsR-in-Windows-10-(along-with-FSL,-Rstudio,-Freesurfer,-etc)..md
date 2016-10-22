@@ -103,7 +103,7 @@ sudo gdebi rstudio-0.99.903-amd64.deb
 ***
 ### Finally, you can install ANTs
 ```
-sudo apt-get install cmake-curses-gui ### install ccmake
+sudo apt-get install -y cmake-curses-gui ### install ccmake
 git clone git://github.com/stnava/ANTs.git
 mkdir antsbin
 cd antsbin
