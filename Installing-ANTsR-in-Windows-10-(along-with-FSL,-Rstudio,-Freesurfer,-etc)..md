@@ -72,10 +72,10 @@ c(
 ```
 Now install ANTsR:
 ```
-sudo apt-get install git
+sudo apt-get -y install git
 git clone https://github.com/stnava/ITKR.git
 git clone https://github.com/stnava/ANTsR.git
-sudo apt-get install cmake
+sudo apt-get -y install cmake
 sudo R CMD INSTALL ITKR
 sudo R CMD INSTALL ANTsR
 ```
