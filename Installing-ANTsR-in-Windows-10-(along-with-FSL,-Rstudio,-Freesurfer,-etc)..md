@@ -26,7 +26,7 @@ sudo apt-get -y install r-base
 ```
 
 ### Install ITKR and ANTsR  
-First, open R and install ANTsR dependencies
+First, open install the dependencies in R:
 ```
 install.packages(
 c(
@@ -70,7 +70,7 @@ c(
 "wmtsa")
 )
 ```
-Now install ANTsR:
+Then exit R and install ANTsR:
 ```
 sudo apt-get -y install git
 sudo apt-get -y install cmake
