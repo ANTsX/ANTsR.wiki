@@ -113,5 +113,5 @@ ccmake ../ANTs
 make -j 4
 ```
 ***
-#### I have tried `fslview`, `freeview`, `rstudio`, and R plots so far, and GUIs work well.
+#### So far I have tried `fslview`, `freeview`, `rstudio`, and R plots so far, and GUIs work well.
 
