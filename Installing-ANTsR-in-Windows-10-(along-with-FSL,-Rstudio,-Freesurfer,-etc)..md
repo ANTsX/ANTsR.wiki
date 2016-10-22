@@ -23,6 +23,7 @@ git clone https://github.com/stnava/ITKR.git
 git clone https://github.com/stnava/ANTsR.git
 sudo apt-get install cmake
 sudo R CMD INSTALL ITKR
+  
 # install ANTsR dependencies
 install.packages(
 c(
@@ -65,17 +66,15 @@ c(
 "visreg",
 "wmtsa")
 )
+
 # now you are ready to install ANTsR
 sudo R CMD INSTALL ANTsR
 ```
   
 Voila! you now have ANTsR on Windows.  
   
-The Linux subsystem on Win10 is not supposed to support gui applications. This is a problem if you want to plot something in R, or use Gui applications. The [workaround](http://www.pcworld.com/article/3055403/windows/windows-10s-bash-shell-can-run-graphical-linux-applications-with-this-trick.html) is to use a local X-server in Windows:  
-**[Install Xming](https://sourceforge.net/projects/xming/)** and open it. Now tell the linux subsystem where to display things:
-```
-export DISPLAY=:0
-```
+The Linux subsystem on Win10 is not supposed to support gui applications. This is a problem if you want to plot in R, or use Gui applications. The [workaround](http://www.pcworld.com/article/3055403/windows/windows-10s-bash-shell-can-run-graphical-linux-applications-with-this-trick.html) is to install an X-server in Windows (for example: [Xming](https://sourceforge.net/projects/xming/) or [vcXsrv](https://sourceforge.net/projects/vcxsrv/reviews). But those software do not produce accurate displays, the most accurate can be achieved with with [MobaXterm](http://mobaxterm.mobatek.net/). 
+  
 ***
 ### Now you can install Rstudio:
 ```
