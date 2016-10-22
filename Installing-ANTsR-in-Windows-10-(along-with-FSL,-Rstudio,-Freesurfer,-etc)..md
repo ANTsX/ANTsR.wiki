@@ -73,7 +73,7 @@ sudo R CMD INSTALL ANTsR
   
 Voila! you now have ANTsR on Windows.  
   
-The Linux subsystem on Win10 is not supposed to support gui applications. This is a problem if you want to plot in R, or use Gui applications. The [workaround](http://www.pcworld.com/article/3055403/windows/windows-10s-bash-shell-can-run-graphical-linux-applications-with-this-trick.html) is to install an X-server in Windows (for example: [Xming](https://sourceforge.net/projects/xming/) or [vcXsrv](https://sourceforge.net/projects/vcxsrv/reviews). But those software do not produce accurate displays, the most accurate can be achieved with with [MobaXterm](http://mobaxterm.mobatek.net/). 
+The Linux subsystem was designed as a command line tool. To enable using graphic interfaces (Rstudio, FSL, Freesurfer) you have to install an X-server in Windows (for example: [Xming](https://sourceforge.net/projects/xming/) or [vcXsrv](https://sourceforge.net/projects/vcxsrv/reviews). The above options are not great, the most accurate display I tried is [MobaXterm](http://mobaxterm.mobatek.net/). However, no server I tried is stable, at some point all of them crash, but most of the gui work fine.
   
 ***
 ### Now you can install Rstudio:
