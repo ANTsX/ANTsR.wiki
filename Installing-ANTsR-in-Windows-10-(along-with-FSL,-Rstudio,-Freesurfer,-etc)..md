@@ -27,7 +27,7 @@ sudo apt-get -y install r-base
 
 ### Install ITKR and ANTsR  
 First, open install the dependencies in R:  
-_Installing all these packages will take a while_  
+_(Note, installing so many packages will take a while)_  
 ```
 install.packages(
 c(
