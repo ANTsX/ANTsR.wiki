@@ -106,7 +106,7 @@ _MRtrix viewer (`mrview`) requires special drivers and [will not work](http://mr
 ### Finally, you can install ANTs
 ```
 sudo apt-get install -y cmake-curses-gui ### install ccmake
-git clone git://github.com/stnava/ANTs.git
+git clone https://github.com/stnava/ANTs.git
 mkdir antsbin
 cd antsbin
 ccmake ../ANTs
