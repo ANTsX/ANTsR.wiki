@@ -76,8 +76,10 @@ Then exit R and install ANTsR:
 sudo apt-get -y install git
 sudo apt-get -y install cmake
 git clone https://github.com/stnava/ITKR.git
+git clone https://github.com/stnava/ANTsRCore.git
 git clone https://github.com/stnava/ANTsR.git
 sudo R CMD INSTALL ITKR
+sudo R CMD INSTALL ANTsRCore
 sudo R CMD INSTALL ANTsR
 ```
   
