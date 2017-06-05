@@ -1,0 +1,1 @@
+this is still WIP but see discussion [here](https://github.com/stnava/ANTsR/issues/162) and also a script on github that you might find by searching for `muschellij2/antsr_travis.sh`
