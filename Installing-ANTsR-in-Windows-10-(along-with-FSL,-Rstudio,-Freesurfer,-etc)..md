@@ -93,9 +93,11 @@ The Linux subsystem was designed as a command line tool. To enable using graphic
 sudo apt-get install gdebi-core
 sudo apt-get install libxslt1-dev # library needed for rstudio
 # get rstudio 64bit for Ubuntu at https://www.rstudio.com/products/rstudio/download/
-wget https://download1.rstudio.org/rstudio-1.0.153-amd64.deb
-sudo gdebi rstudio-0.99.903-amd64.deb
+wget -O rstudio.deb https://download1.rstudio.org/rstudio-1.0.153-amd64.deb
+sudo gdebi rstudio.deb
+rm rstudio.deb
 ```
+
 ***
 ### And you can install FSL ([see instructions](http://www.nemotos.net/?p=1481)).
 ***
