@@ -119,9 +119,9 @@ make -j 4
 ```
 Add ANTs to the path:
 ```
-echo "export ANTSPATH=$PWD/bin" >> ~/.bashrc
+cp -R ${PWD}/../ANTs/Scripts/* $PWD/bin
+echo "export ANTSPATH=$PWD/bin/" >> ~/.bashrc
 echo "PATH=\${ANTSPATH}:\${PATH}" >> ~/.bashrc
-echo "PATH=${PWD}/../ANTs/Scripts/:\${PATH}"  >> ~/.bashrc
 source ~/.bashrc
 ```
 ***
