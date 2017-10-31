@@ -12,7 +12,11 @@ Anyone can fork the repository, make and test their changes, then issue a pull r
 
 # Additional dependencies
 
-To build and test the documentation, install [pandoc](https://pandoc.org) and [pandoc-citeproc](https://github.com/jgm/pandoc-citeproc).  
+To build and test the documentation, install [pandoc](https://pandoc.org) and [pandoc-citeproc](https://github.com/jgm/pandoc-citeproc). Install the latest markdown packages with:
+
+```
+devtools::install_github("rstudio/rmarkdown")
+```
 
 # Adding R code
 
