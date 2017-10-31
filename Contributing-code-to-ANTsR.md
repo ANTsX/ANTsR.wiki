@@ -10,6 +10,9 @@ Anyone can fork the repository, make and test their changes, then issue a pull r
 
 [Learn more about working with issues and pull requests on Github](https://help.github.com/categories/collaborating-on-projects-using-issues-and-pull-requests/)
 
+# Additional dependencies
+
+To build and test the documentation, install [pandoc](https://pandoc.org) and [pandoc-citeproc](https://github.com/jgm/pandoc-citeproc).  
 
 # Adding R code
 
