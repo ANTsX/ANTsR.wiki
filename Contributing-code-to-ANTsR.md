@@ -20,6 +20,12 @@ devtools::install_github("rstudio/rmarkdown")
 
 # Adding R code
 
+## Coding style
+
+* Use `<-` for assignment
+* Naming conventions
+* Other style points
+
 ## Documentation
 
 R functions must be properly documented with roxygen. Each user-exposed function must be documented (see the existing code for examples). The documentation is written in the `.R` file itself, the `.rmd` files in the `man/` directory are automatically generated and should not be edited by hand.
@@ -49,8 +55,6 @@ myFunction <- function(paramName, anotherParam = defaultValue) {
 
 ## Building the documentation
 
-In R:
-
 ```
 library(roxygen2)
 setwd("/home/me/myAntsR")
@@ -59,6 +63,25 @@ roxygenize()
 
 # Testing 
 
+## Testing the package with `devtools`
+
 ```
 devtools::check("/path/to/ANTsR")
 ```
+
+## Function examples
+
+Self-contained tests should be included as examples in the function's man page. Tests must be fast (< 5 seconds, faster if possible), as they are all run when the code is checked using devtools or `R CMD CHECK`. Longer examples can be included in a `\dontrun{}` block. This is useful to share examples that are too long to run automatically, but might still be useful for testing offline. 
+
+The other purpose of the examples is to demonstrate the use of the function. This can be accomplished by defining realistic use cases as tests, even with very simplified data. Using clear naming in tests, and explaining the steps with comments, is also helpful.
+
+
+# Vignettes
+
+Why vignettes are useful
+
+
+# Making a pull request
+
+## Travis output
+
