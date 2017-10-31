@@ -51,3 +51,7 @@ roxygenize()
 ```
 
 # Testing 
+
+```
+devtools::check("/path/to/ANTsR")
+```
