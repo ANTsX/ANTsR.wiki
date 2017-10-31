@@ -18,13 +18,15 @@ To build and test the documentation, install [pandoc](https://pandoc.org) and [p
 devtools::install_github("rstudio/rmarkdown")
 ```
 
+Some of the vignettes use additional dependencies, listed [here](https://github.com/ANTsX/ANTsR/wiki/ANTsR-Dependencies-for-(close-to)-full-functionality).
+
 # Adding R code
 
 ## Coding style
 
 * Use `<-` for assignment
-* Naming conventions
-* Other style points
+* TODO Naming conventions
+* TODO Other style points
 
 ## Documentation
 
@@ -78,10 +80,11 @@ The other purpose of the examples is to demonstrate the use of the function. Thi
 
 # Vignettes
 
-Why vignettes are useful
+TODO Why vignettes are useful
 
 
 # Making a pull request
 
 ## Travis output
 
+TODO explain what Travis does and how to interpret results.
