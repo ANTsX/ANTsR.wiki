@@ -125,5 +125,5 @@ echo "PATH=\${ANTSPATH}:\${PATH}" >> ~/.bashrc
 source ~/.bashrc
 ```
 ***
-So far I have tried the GUIs for `fslview`, `freeview`, `rstudio`, and R plots, all working well (albeit showing warning and errors in command line, which will fixed in later versions of Windows Linux Subsystem).
+So far I have tried the GUIs for `fslview`, `freeview`, `rstudio`, and R plots, all working, albeit showing warning and errors in command line. Sometimes RStudio starts but menus don't work, in which case I close and restart RStudio and all works better.
 
