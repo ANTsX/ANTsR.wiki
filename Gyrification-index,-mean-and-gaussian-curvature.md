@@ -1,6 +1,6 @@
 Method : [Shape operator for images](https://www.ncbi.nlm.nih.gov/pubmed/15344450)
 
-![example calculation of sulci and gyri](https://imgur.com/a/DVoNL8N)
+example calculation of sulci and gyri [https://imgur.com/a/DVoNL8N](https://imgur.com/a/DVoNL8N)
 
 ```
 library( ANTsR )
