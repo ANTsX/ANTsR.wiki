@@ -24,7 +24,7 @@ sulc = thresholdImage( gyrsulc, 2, 2 )  + thresholdImage( gyrsulc, 6, 6 )
 gyrsulc = gyri + sulc * 2
 antsImageWrite( gyrsulc, '/tmp/kapgs.nii.gz' )
 # count gyrus and sulcus
-table( gyrsulc )
+table( gyrsulc[ gyrsulc > 0] )
 ```
 approximate:
 
