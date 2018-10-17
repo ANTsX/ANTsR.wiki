@@ -97,6 +97,7 @@ wget -O rstudio.deb https://download1.rstudio.org/rstudio-1.0.153-amd64.deb
 sudo gdebi rstudio.deb
 rm rstudio.deb
 ```
+UPDATE 2018-10-17: The new Rstudio v2 does not work anymore in Ubuntu WLS; the authors do not plan to support WLS. Maybe this will be resolved later, you can use any earlier version and should work.  
 
 ***
 ### And you can install FSL ([see instructions](http://www.nemotos.net/?p=1481)).
