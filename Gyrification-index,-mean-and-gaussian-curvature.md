@@ -2,6 +2,8 @@ Method : [Shape operator for images](https://www.ncbi.nlm.nih.gov/pubmed/1534445
 
 example calculation of sulci and gyri [https://imgur.com/a/DVoNL8N](https://imgur.com/a/DVoNL8N)
 
+see `?localGyrificationIndex` in ANTsR
+
 ```
 library( ANTsR )
 fn = 'brainseg.nii.gz'
