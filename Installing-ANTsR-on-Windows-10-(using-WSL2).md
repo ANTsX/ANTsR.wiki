@@ -91,9 +91,9 @@ install.packages(c('pixmap','misc3d'))
 ```
 
 ## Faster R processing
-R uses certain libraries to do fast math operations. These libraries are called BLAS and LAPACK. Turns out there are better variants of these libraries, such as OpenBLAS, which can do math operations much faster. I have not tested real ANTsR pipelines, but the tests below show fantastic improvement.
+R uses BLAS and LAPACK libraries to do math operations. Turns out there are better variants of these libraries than those coming by default in our system. For example, OpenBLAS is freely available and can do math operations much faster. I have not tested real ANTsR pipelines, but the tests below show a lot of speed improvement.
   
-Here is how you install OpenBLAS:
+Install OpenBLAS:
 ```
 sudo apt-get install libopenblas-base
 ```
