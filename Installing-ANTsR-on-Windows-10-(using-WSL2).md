@@ -29,7 +29,7 @@ If you see the message _`WSL 2 requires an update to its kernel component`_ you 
 More examples on installing WSL2 [here](https://www.omgubuntu.co.uk/how-to-install-wsl2-on-windows-10), [here](https://www.sitepoint.com/wsl2-windows-terminal/), and [here](https://pureinfotech.com/install-windows-subsystem-linux-2-windows-10/).
 
 
-## Get MobaXterm
+## Get MobaXterm (optional)
 This is not required, but if you are on Windows, chances are you need a decent terminal handler with X11 server. MobaXterm has everything you need for free, including the X11 server. I have used it for years and its a great gem. You can use it in commercial environments as well, as long as you install your own copy (no admin should install it for you). You can get MobaXterm at https://mobaxterm.mobatek.net/.
 
 
@@ -48,7 +48,7 @@ sudo apt install -y r-base r-base-core r-recommended r-base-dev gdebi-core build
 ```
     
     
-## Install RStudio (if you need it)
+## Install RStudio (optional)
 RStudio is useful for interactive sessions and graphic visualization of R task. If you don't need a graphic interface skip this and continue with installing ANTsR.   
     
 Rstudio comes in two flavors: RStudio Desktop and RStudio Server. You can install whichever you like, even both of them. 
