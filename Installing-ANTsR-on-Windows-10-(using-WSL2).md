@@ -64,7 +64,7 @@ sudo apt install -y ./rstudio-1.3.1075-amd64.deb
 Now type `rstudio` in the Linux terminal and you should see the GUI.
     
 #### RStudio Server
-RStudio Server does not need an X11 server. You can see the RStudio itnerface from a browser in Windows.
+RStudio Server does not need an X11 server. You can see the RStudio interface from a browser in Windows. However, plots and graphics have more lag in the browser then in RStudio Desktop in my limited experience.
 ```
 wget https://rstudio.org/download/latest/stable/server/bionic/rstudio-server-latest-amd64.deb
 sudo gdebi rstudio-server-latest-amd64.deb
