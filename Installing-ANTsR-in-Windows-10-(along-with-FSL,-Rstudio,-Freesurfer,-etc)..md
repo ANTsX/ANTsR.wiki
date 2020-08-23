@@ -1,3 +1,17 @@
+***  
+### UPDATE: please refer to the [updated instructions](https://github.com/ANTsX/ANTsR/wiki/Installing-ANTsR-on-Windows-10-(using-WSL2)) for installation of ANTsR on WSL2 in 2020. The instructions on this page are from 2016 and might be outdated.
+***
+
+    |
+    |
+    |
+    |
+    
+    
+  
+  
+
+
 In August 2016, Windows 10 has enabled a full Ubuntu subsystem that enables `bash` and allows any kind of Linux packages to be installed. You can now have ANTsR, ANTs, FSL, Freesurfer directly on Windows 10.  
   
 ***  
