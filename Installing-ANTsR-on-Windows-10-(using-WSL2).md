@@ -34,7 +34,7 @@ This is not required, but if you are on Windows, chances are you need a decent t
 
 
 ## Install R
-First, make sure the system has up to date packages:
+First, make sure Ubuntu packages are up to date:
 ```
 sudo apt update
 sudo apt upgrade -y
