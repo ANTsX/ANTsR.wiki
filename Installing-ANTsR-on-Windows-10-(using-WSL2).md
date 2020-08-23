@@ -49,7 +49,7 @@ sudo apt install -y r-base r-base-core r-recommended r-base-dev gdebi-core build
     
     
 ## Install RStudio (optional)
-RStudio is useful for interactive sessions and graphic visualization of R task. If you don't need a graphic interface skip this and continue with installing ANTsR.   
+RStudio is useful for interactive sessions and graphic visualization of R tasks. If you don't need a graphic interface skip this and continue with installing ANTsR.   
     
 Rstudio comes in two flavors: RStudio Desktop and RStudio Server. You can install whichever you like, even both of them. 
     
