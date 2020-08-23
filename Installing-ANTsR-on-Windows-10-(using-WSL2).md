@@ -10,7 +10,7 @@ WSL2 is available from Windows 10 2004 (aka Version 10.0.19041 Build 19041). See
 You can search [Microsoft Store](https://www.microsoft.com/en-us/search/shop/apps?q=Linux) for Linux distributions. This Wiki example uses Ubuntu is 20.04 LTS (the most recent stable Ubuntu). Once you install Ubuntu from the store and launch it, you will be asked for a username and password. Then you are good to go.
     
 ## Make sure you are using WSL2, not WSL1
-Check the list of installed Linux distros in Windwos with `wsl -l -v` (run in Windows CMD, not Linux):  
+Check the list of installed Linux distros in Windows with `wsl -l -v` (run in Windows CMD, not Linux):  
 ```
   NAME                   STATE           VERSION
 * Ubuntu-20.04           Running         1
@@ -25,7 +25,8 @@ If your Linux is running version 1 (as shown above), you can change it to versio
   docker-desktop         Stopped         2
   docker-desktop-data    Stopped         2
 ```
-If you see the message _`WSL 2 requires an update to its kernel component`_ you will need to download the latest WSL2 kernel [here](https://docs.microsoft.com/en-us/windows/wsl/wsl2-kernel).
+If you see the message _`WSL 2 requires an update to its kernel component`_ you will need to download the latest WSL2 kernel [here](https://docs.microsoft.com/en-us/windows/wsl/wsl2-kernel). You may want to set WSL2 as default version with `wsl --set-default-version 2`.  
+More examples on installing WSL2 [here](https://www.omgubuntu.co.uk/how-to-install-wsl2-on-windows-10), [here](https://www.sitepoint.com/wsl2-windows-terminal/), and [here](https://pureinfotech.com/install-windows-subsystem-linux-2-windows-10/).
 
 
 ## Get MobaXterm
