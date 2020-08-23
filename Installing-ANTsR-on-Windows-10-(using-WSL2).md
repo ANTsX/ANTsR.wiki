@@ -1,13 +1,13 @@
 ## What is WSL2?
-Windows Subsystem for Linux (WSL) is a Linux kernel running directly on Windows 10. This allows users to install one of the Linux distributions directly on their Windows machine (most typically Ubuntu, but see [Microsoft Store](https://www.microsoft.com/en-us/search/shop/apps?q=Linux) for more). You can than use a full Linux environment and install software in it. WSL2 was released on May 2020 as a feature update with Windows 10 2004 (aka Win Version 10.0.19041 Build 19041). WSL2 is much faster and better than the original WSL1 released in 2016.
+Windows Subsystem for Linux (WSL) is a Linux kernel running on Windows 10. Thus, you can use a full Linux environment while being on Windows. WSL2 was released in May 2020 and is the next generation of WSL with much better performance than WSL1, which was released in 2016. 
 
-    
+
 ## Enable WSL2 
-See the official Microsoft instructions on [how to install WSL2](https://docs.microsoft.com/en-us/windows/wsl/install-win10). WSL2 is compatible with the Home, Pro, or Server editions of Windows but not Windows 10 S.   
+WSL2 is available from Windows 10 2004 (aka Version 10.0.19041 Build 19041). See the official Microsoft instructions on [how to install the WSL2 feature](https://docs.microsoft.com/en-us/windows/wsl/install-win10). WSL2 is compatible with the Home, Pro, or Server editions of Windows but not Windows 10 S.   
    
 
 ## Get Linux (Ubuntu 20.04)
-You can now open Microsoft Store and search for a Linux distribution, we recommend getting Ubuntu. At this time, the most stable recent version is Ubuntu 20.04 LTS. Once you double click on the Ubuntu icon, you will need to set up a username and password, and then you can start working in Linux right away.
+You can now open [Microsoft Store](https://www.microsoft.com/en-us/search/shop/apps?q=Linux) and search for a Linux distribution, we recommend getting a recent Ubuntu release. At this time, the most recent Ubuntu is 20.04 LTS. Install the Linux distro and launch it. You will need to select a username and password, and then you are good to go.
     
 ## Make sure you you are using WSL2, not WSL1
 If you had WSL1 installed, you can convert a Linux installation to WSL2:
@@ -28,7 +28,7 @@ Then check again the version shows 2. `wsl -l -v`
   docker-desktop         Stopped         2
   docker-desktop-data    Stopped         2
 ```
-If you see the message `WSL 2 requires an update to its kernel component` you will need to download the latest WSL2 kernel [here](https://docs.microsoft.com/en-us/windows/wsl/wsl2-kernel). Then you can convert existing distros to WSL2.
+If you see the message `_WSL 2 requires an update to its kernel component_` you will need to download the latest WSL2 kernel [here](https://docs.microsoft.com/en-us/windows/wsl/wsl2-kernel). Then you can convert existing distros to WSL2.
 
 
 ## Get MobaXterm
