@@ -90,16 +90,17 @@ Finally, install a couple of packages that will allow you to display brain image
 install.packages(c('pixmap','misc3d'))
 ```
 
-## Faster processing
+## Faster R processing
 R uses certain libraries to do fast math operations. These libraries are called BLAS and LAPACK. Turns out there are better variants of these libraries, such as OpenBLAS, which can do math operations much faster. I have not tested real ANTsR pipelines, but the tests below show fantastic improvement.
   
 Here is how you install OpenBLAS:
 ```
 sudo apt-get install libopenblas-base
 ```
-To switch between OpenBLAS and existing system libraries you select among the options that appear with:
+To switch between OpenBLAS and existing system libraries you select among the options that appear with:   
+`sudo update-alternatives --config libblas.so.3-x86_64-linux-gnu`
+
 ```
- sudo update-alternatives --config libblas.so.3-x86_64-linux-gnu
   Selection    Path                                                     Priority   Status
 ------------------------------------------------------------
 * 0            /usr/lib/x86_64-linux-gnu/openblas-pthread/libblas.so.3   100       auto mode
@@ -121,7 +122,7 @@ Using system BLAS:
  76.573   0.459  77.052
 
 ```
-OpenBLAS is 10x-15x faster on my computer. Seems there is also better parallelization going on. More discussions on speeding up BLAS processing can be found [here](http://brettklamer.com/diversions/statistical/faster-blas-in-r/), [here](https://www.r-bloggers.com/for-faster-r-use-openblas-instead-better-than-atlas-trivial-to-switch-to-on-ubuntu/), and [here](https://csantill.github.io/RPerformanceWBLAS/).
+OpenBLAS is 10x-15x faster on my computer. Seems there is also better parallelization going on. More information on BLAS optimization can be found [here](http://brettklamer.com/diversions/statistical/faster-blas-in-r/), [here](https://www.r-bloggers.com/for-faster-r-use-openblas-instead-better-than-atlas-trivial-to-switch-to-on-ubuntu/), and [here](https://csantill.github.io/RPerformanceWBLAS/).
 
 ## What about Freesurfer, FSL, ANTs?
 You can check [the original Wiki page](https://github.com/ANTsX/ANTsR/wiki/Installing-ANTsR-in-Windows-10-(along-with-FSL,-Rstudio,-Freesurfer,-etc).) which has some links. In principle, you should simply follow the instructions given by each software. WSL2 can be thought of as a regular linux machine. 
