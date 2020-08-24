@@ -1,5 +1,5 @@
 ## What is WSL2?
-Windows Subsystem for Linux (WSL) is a Linux kernel running on Windows 10 which enables a full Linux environment. The first WSL (WSL1) was released in 2016 and runs on an emulated Linux kernel. WSL2 is the next generation of WSL1, runs on a real Linux kernel, and performs much better then WSL1.  
+Windows Subsystem for Linux (WSL) is a Linux kernel running on Windows 10 which enables a full Linux environment. The first WSL (WSL1) was released in 2016 and runs on an emulated Linux kernel. WSL2 is the next generation of WSL1, runs on a real Linux kernel, and performs much better then WSL1. WSL2 was released in 2020.  
 
 
 ## Enable WSL2 
