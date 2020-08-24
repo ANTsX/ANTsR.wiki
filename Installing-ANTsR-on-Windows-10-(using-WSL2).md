@@ -30,7 +30,7 @@ More examples on installing WSL2 [here](https://www.omgubuntu.co.uk/how-to-insta
 
 
 ## Get MobaXterm (optional)
-This is not required, but if you are on Windows, chances are you need a decent terminal handler with X11 server. MobaXterm has everything you need for free, including the X11 server. I have used it for years and its a great gem. You can use it in commercial environments as well, as long as you install your own copy (no admin should install it for you). You can get MobaXterm at https://mobaxterm.mobatek.net/.
+This is not required, but if you are on Windows, chances are you need a decent terminal handler with an X11 server. MobaXterm has everything you need for free, including the X11 server. I have used it for years and its a great gem. You can use it in commercial environments as well, as long as you install your own copy (no admin should install it for you). You can get MobaXterm at https://mobaxterm.mobatek.net/.
 
 
 ## Install R
