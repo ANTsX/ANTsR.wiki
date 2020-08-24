@@ -58,7 +58,7 @@ RStudio Desktop opens a full window of RStudio, but for this to happen you need 
 The following commands will install RStudio Desktop in Ubuntu 20.04 (more comprehensive instructions [here](https://github.com/rstudio/rstudio/issues/6760)):
 ```
 sudo apt install -y libnss3
-echo "export DISPLAY=\"\$(/sbin/ip route | awk '/default/ { print \$3 }'):0\"" >> ./.bashrc
+echo "export DISPLAY=\"\$(/sbin/ip route | awk '/default/ { print \$3 }'):0\"" >> ~/.bashrc
 wget https://s3.amazonaws.com/rstudio-ide-build/desktop/bionic/amd64/rstudio-1.3.1075-amd64.deb
 sudo apt install -y ./rstudio-1.3.1075-amd64.deb
 ```
