@@ -108,13 +108,13 @@ To switch between OpenBLAS and existing system libraries you select among the op
 ```
 
 Below is a performance test on a MS Surface Pro 5 i7 (Intel CPU)  
-Using OpenBLAS:
+Using OpenBLAS (option 2 above):
 ```
 > system.time({ x <- replicate(5e3, rnorm(5e3)); tcrossprod(x) })
    user  system elapsed
  11.183   0.642   4.892
 ```
-Using system BLAS:
+Using system BLAS (option 1 above):
 ```
 > system.time({ x <- replicate(5e3, rnorm(5e3)); tcrossprod(x) })
    user  system elapsed
