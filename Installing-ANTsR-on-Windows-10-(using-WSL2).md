@@ -75,16 +75,16 @@ Now you can just open your browser and go to http://localhost:8787/. The usernam
     
 
 ## Install ANTsR
-From the R terminal (or RStudio if you are using it), first install devtools:
+From the R terminal (or RStudio), install devtools first:
 ```
 install.packages('devtools')
 ```
-Then install ANTsR. This will install in series ITKR->ANTsRCore->ANTsR and will take a long time:
+then install ANTsR:
 ```
 devtools::install_github('ANTsX/ANTsR')
 ```
-You can simply try loading ANTsR to make sure is installed `library(ANTsR)`.   
-Finally, install a couple of packages that will allow you to display brain images using ANTsR:
+This will install in series ITKR->ANTsRCore->ANTsR and will take a long time. To verify the installation, you can load the package with `library(ANTsR)`.   
+Finally, install the two packages below if you want to plot brain images in R using the `plot` function:
 ```
 install.packages(c('pixmap','misc3d'))
 ```
