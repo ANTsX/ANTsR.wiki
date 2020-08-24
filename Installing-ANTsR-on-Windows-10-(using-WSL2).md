@@ -54,14 +54,15 @@ RStudio is useful for interactive sessions and graphic visualization of R tasks.
 Rstudio comes in two flavors: RStudio Desktop and RStudio Server. You can install whichever you like, even both of them. 
     
 #### RStudio Desktop
-RStudio Desktop opens a full window of RStudio, but for this to happen you need an X11 server on Windows, and proper settings in Linux to send the signal towards the Windows' X11 server. MobaXterm has an integrated X11, so you don't need anything else (just make sure X11 server in MobaXterm is enabled). The following commands worked for me (you can see [here](https://github.com/rstudio/rstudio/issues/6760) more details):
+RStudio Desktop opens a full window of RStudio, but for this to happen you need an X11 server on Windows, and proper settings in Linux to send the signal towards the Windows' X11 server. MobaXterm has an integrated X11, so you don't need anything else (just make sure X11 server in MobaXterm is enabled).   
+The following commands will install RStudio Desktop in Ubuntu 20.04 (more comprehensive instructions [here](https://github.com/rstudio/rstudio/issues/6760)):
 ```
 sudo apt install -y libnss3
 echo "export DISPLAY=\"\$(/sbin/ip route | awk '/default/ { print \$3 }'):0\"" >> ./.bashrc
 wget https://s3.amazonaws.com/rstudio-ide-build/desktop/bionic/amd64/rstudio-1.3.1075-amd64.deb
 sudo apt install -y ./rstudio-1.3.1075-amd64.deb
 ```
-Now type `rstudio` in the Linux terminal and you should see the GUI.
+Now type `rstudio` in the Linux terminal and you should see the GUI popping up.
     
 #### RStudio Server
 RStudio Server does not need an X11 server, you can see the interface from a browser in Windows. Copy-paste functions work very well with the browser solutions (perhaps better than in RStudio Desktop), but there might be a small lag in the display of plots and graphics.
