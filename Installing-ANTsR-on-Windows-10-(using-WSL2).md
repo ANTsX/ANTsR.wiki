@@ -107,7 +107,7 @@ To switch between OpenBLAS and existing system libraries you select among the op
   2            /usr/lib/x86_64-linux-gnu/openblas-pthread/libblas.so.3   100       manual mode
 ```
 
-And here are a couple of tests on my MS Surface Pro 5 i7 (Intel CPU):
+Below is a performance test on a MS Surface Pro 5 i7 (Intel CPU)  
 Using OpenBLAS:
 ```
 > system.time({ x <- replicate(5e3, rnorm(5e3)); tcrossprod(x) })
