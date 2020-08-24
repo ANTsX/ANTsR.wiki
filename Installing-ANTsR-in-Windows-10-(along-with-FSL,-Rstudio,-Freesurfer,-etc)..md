@@ -1,5 +1,5 @@
 ***  
-### UPDATE: please refer to the [updated instructions](https://github.com/ANTsX/ANTsR/wiki/Installing-ANTsR-on-Windows-10-(using-WSL2)) for installation of ANTsR on WSL2 in 2020. The instructions on this page are from 2016 and might be outdated.
+### UPDATE: please refer to the [2020 updated instructions](https://github.com/ANTsX/ANTsR/wiki/Installing-ANTsR-on-Windows-10-(using-WSL2)) for the installation of ANTsR on WSL2. The instructions on this page are from 2016 and may be outdated.
 ***
 
     |
