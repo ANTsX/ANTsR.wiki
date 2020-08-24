@@ -7,7 +7,7 @@ WSL2 is available from Windows 10 2004 (aka Version 10.0.19041 Build 19041). See
    
 
 ## Install Linux (Ubuntu 20.04)
-You can search [Microsoft Store](https://www.microsoft.com/en-us/search/shop/apps?q=Linux) for Linux distributions. This Wiki example uses Ubuntu is 20.04 LTS (the most recent stable Ubuntu). Once you install Ubuntu from the store and launch it, you will be asked for a username and password. Then you are good to go.
+You can search the [Microsoft Store](https://www.microsoft.com/en-us/search/shop/apps?q=Linux) for Linux distributions. This Wiki example uses Ubuntu is 20.04 LTS (the most recent stable Ubuntu). Once you install Ubuntu from the store and launch it, you will be asked for a username and password. Then you are good to go.
     
 ## Make sure you are using WSL2, not WSL1
 Check the list of installed Linux distros in Windows with `wsl -l -v` (run in Windows CMD, not Linux):  
