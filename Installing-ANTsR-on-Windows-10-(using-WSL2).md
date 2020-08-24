@@ -89,7 +89,7 @@ Finally, install the two packages below if you want to plot brain images in R us
 install.packages(c('pixmap','misc3d'))
 ```
 
-## Faster R processing
+## Faster R processing (optional)
 R uses BLAS and LAPACK libraries to do math operations. Turns out there are better variants of these libraries than those coming by default in our system. For example, OpenBLAS is freely available and can do math operations much faster. I have not tested real ANTsR pipelines, but the tests below show a lot of speed improvement.
   
 Install OpenBLAS:
