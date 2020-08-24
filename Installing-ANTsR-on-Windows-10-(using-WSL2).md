@@ -3,7 +3,7 @@ Windows Subsystem for Linux (WSL) is a Linux kernel running on Windows 10 which 
 
 
 ## Enable WSL2 
-WSL2 is available from Windows 10 2004 (aka Version 10.0.19041 Build 19041). See the official Microsoft instructions on [how to install the WSL2 feature](https://docs.microsoft.com/en-us/windows/wsl/install-win10). WSL2 is compatible with the Home, Pro, or Server editions of Windows but not Windows 10 S.   
+WSL2 is available from Windows 10 2004 (aka Version 10.0.19041 Build 19041). See the official Microsoft instructions on [how to install the WSL2 feature](https://docs.microsoft.com/en-us/windows/wsl/install-win10). WSL2 is compatible with Windows Home, Pro, or Server editions but not Windows 10 S.   
    
 
 ## Get Linux (Ubuntu 20.04)
