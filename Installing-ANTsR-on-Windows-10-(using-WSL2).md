@@ -6,7 +6,7 @@ Windows Subsystem for Linux (WSL) is a Linux kernel running on Windows 10 which 
 WSL2 is available from Windows 10 2004 (aka Version 10.0.19041 Build 19041). See the official Microsoft instructions on [how to install the WSL2 feature](https://docs.microsoft.com/en-us/windows/wsl/install-win10). WSL2 is compatible with Windows Home, Pro, or Server editions but not Windows 10 S.   
    
 
-## Get Linux (Ubuntu 20.04)
+## Install Linux (Ubuntu 20.04)
 You can search [Microsoft Store](https://www.microsoft.com/en-us/search/shop/apps?q=Linux) for Linux distributions. This Wiki example uses Ubuntu is 20.04 LTS (the most recent stable Ubuntu). Once you install Ubuntu from the store and launch it, you will be asked for a username and password. Then you are good to go.
     
 ## Make sure you are using WSL2, not WSL1
