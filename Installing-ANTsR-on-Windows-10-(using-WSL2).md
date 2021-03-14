@@ -55,7 +55,7 @@ RStudio is useful for interactive sessions and graphic visualization of R tasks.
 Rstudio comes in two flavors: RStudio Desktop and RStudio Server. You can install whichever you like, even both of them. 
     
 #### RStudio Desktop
-RStudio Desktop opens a full window of RStudio, but for this to happen you need an X11 server on Windows, and proper settings in Linux to send the signal towards the Windows' X11 server. MobaXterm has an integrated X11, so you don't need anything else (just make sure X11 server in MobaXterm is enabled).   
+RStudio Desktop opens a full window of RStudio, but for this to happen you need an X11 server on Windows, and proper settings in Linux to send the signal towards the Windows' X11 server. MobaXterm has an integrated X11, so you don't need anything else (just make sure X11 server in MobaXterm is enabled, and start RStudio from the MobaXterm terminal).   
 The following commands will install RStudio Desktop in Ubuntu 20.04 (more comprehensive instructions [here](https://github.com/rstudio/rstudio/issues/6760)):
 ```
 sudo apt install -y libnss3
