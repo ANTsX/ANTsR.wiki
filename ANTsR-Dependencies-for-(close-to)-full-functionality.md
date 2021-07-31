@@ -12,7 +12,7 @@ c(
 "caret",
 "cluster",
 "d3Network",
-"DMwR",
+# "DMwR",
 "e1071",
 "extremevalues",
 "fastICA",
@@ -20,7 +20,6 @@ c(
 "fpc",
 "glasso",
 "glmnet",
-"grid",
 "igraph",
 "irlba",
 "knitr",
@@ -37,7 +36,6 @@ c(
 "psych",
 "randomForest",
 "RcppHNSW",
-"rflann",
 "rgl",
 "rmarkdown",
 "robust",
@@ -47,7 +45,6 @@ c(
 "sna",
 "testthat",
 "viridis",
-"visreg",
-"wmtsa")
+"visreg" )
 )
 ```
